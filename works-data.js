@@ -1,5 +1,6 @@
 /* 由 Claude 依照成果頁的勾選產生。nm 是作品名稱、tags 是分類、imgs 是詳細頁輪播的圖。直接改這裡的文字就能改名 */
 const NEW_WORKS=[
+{"id": "p107", "nm": "陽明交大｜《在地好食力》高齡友善食譜手冊", "tags": ["平面設計"], "img": "works/p107/01.jpg", "vid": "", "imgs": [{"img": "works/p107/01.jpg"}, {"img": "works/p107/02.jpg"}, {"img": "works/p107/03.jpg"}]},
 {"id": "p105", "nm": "TEL｜Awareness 木質杯墊", "tags": ["包裝贈品"], "img": "works/p105/01.jpg", "vid": "", "imgs": [{"img": "works/p105/01.jpg"}, {"img": "works/p105/02.jpg"}]},
 {"id": "p106", "nm": "TEL｜Awareness 識別證套", "tags": ["包裝贈品"], "img": "works/p106/01.jpg", "vid": "", "imgs": [{"img": "works/p106/01.jpg"}, {"img": "works/p106/02.jpg"}]},
 {"id": "p104", "nm": "伊甸基金會｜便條紙", "tags": ["包裝贈品"], "img": "works/p104/01.jpg", "vid": "", "imgs": [{"img": "works/p104/01.jpg"}, {"img": "works/p104/02.jpg"}, {"img": "works/p104/03.jpg"}]},
