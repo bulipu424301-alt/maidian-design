@@ -1,4 +1,26 @@
 User-agent: *
 Allow: /
 
+# AI 搜尋與 AI 助理的爬蟲，明確允許
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://pointdesigntw.com/sitemap.xml
