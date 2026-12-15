@@ -1,5 +1,7 @@
 /* 由 Claude 依照成果頁的勾選產生。nm 是作品名稱、tags 是分類、imgs 是詳細頁輪播的圖。直接改這裡的文字就能改名 */
 const NEW_WORKS=[
+{"id": "p103", "nm": "伊甸基金會｜視障宣導冰敷墊", "tags": ["包裝贈品"], "img": "works/p103/01.jpg", "vid": "", "imgs": [{"img": "works/p103/01.jpg"}]},
+{"id": "p102", "nm": "伊甸基金會｜冷敷墊贈品", "tags": ["包裝贈品"], "img": "works/p102/01.jpg", "vid": "", "imgs": [{"img": "works/p102/01.jpg"}, {"img": "works/p102/02.jpg"}, {"img": "works/p102/03.jpg"}, {"img": "works/p102/04.jpg"}]},
 {"id": "p001", "nm": "TEL｜2027 桌曆「羊羊吃台灣美食」", "tags": ["科技業", "插畫", "包裝贈品"], "img": "works/p001/01.jpg", "vid": "", "imgs": [{"img": "works/p001/01.jpg"}, {"img": "works/p001/02.jpg"}, {"img": "works/p001/03.jpg"}, {"img": "works/p001/04.jpg"}, {"img": "works/p001/05.jpg"}, {"img": "works/p001/06.jpg"}, {"img": "works/p001/07.jpg"}, {"img": "works/p001/08.jpg"}, {"img": "works/p001/09.jpg"}, {"img": "works/p001/10.jpg"}, {"img": "works/p001/11.jpg"}, {"img": "works/p001/12.jpg"}]},
 {"id": "p013", "nm": "TEL｜現場注意宣導海報", "tags": ["科技業", "平面設計"], "img": "works/p013/01.jpg", "vid": "", "imgs": [{"img": "works/p013/01.jpg"}, {"img": "works/p013/02.jpg"}]},
 {"id": "p002", "nm": "衛福部疾病管制署｜抗生素宣導 L 夾", "tags": ["政府案件", "包裝贈品"], "img": "works/p002/01.jpg", "vid": "", "imgs": [{"img": "works/p002/01.jpg"}]},
